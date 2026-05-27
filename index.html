@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlexBox</title>
+
+    <style>
+        /* CSS Flexbox Base (Pai) */
+        .container {
+            display: flex;
+            flex-direction: row;
+            border-style: groove;
+        }
+        .div1{
+            flex: 1;
+            background-color: rgb(255, 80, 80);
+            margin: 10px;
+            padding: 10px;
+            font-size: 10px;
+        }
+        .div2{
+            flex: 2;
+            background-color: rgb(80, 83, 255);
+            margin: 10px;
+            padding: 10px;
+            font-size: 10px;
+        }
+        .div3{
+            flex: 3;
+            background-color: rgb(255, 80, 80);
+            margin: 10px;
+            padding: 10px;
+            font-size: 10px;
+        }
+        .div4{
+            flex: 4;
+            background-color: rgb(80, 83, 255);
+            margin: 10px;
+            padding: 10px;
+            font-size: 10px;
+        }
+        .container2 {
+            display: flex;
+            flex-direction:
+            column-reverse;
+        }
+
+        /*.container div {
+            background-color: #ff0000;
+            margin: 10px;
+            padding: 10px;
+            font-size: 18px;
+            color: aliceblue;
+        }*/
+    </style>
+</head>
+
+<body>
+
+    <!-- Container Pai -->
+    <div class="container">
+        <div class="div1">1</div>
+        <div class="div2">2</div>
+        <div class="div3">3</div>
+        <div class="div4">4</div>
+    </div>
+
+</body>
+</html>
